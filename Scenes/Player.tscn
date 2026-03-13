@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://7mg7lgos85hb"]
+
+[ext_resource type="Texture2D" uid="uid://ctvtylqxkksmn" path="res://car/formulaOneCar.png" id="1_4ccio"]
+[ext_resource type="Script" uid="uid://doh7dih0hn14n" path="res://Scenes/Player.gd" id="1_qj4oa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kyqiw"]
+size = Vector2(151, 303)
+
+[node name="Player" type="RigidBody2D" unique_id=305059421]
+gravity_scale = 0.0
+script = ExtResource("1_qj4oa")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=362965023]
+position = Vector2(9.536743e-07, -0.9999962)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_4ccio")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1582520845]
+zoom = Vector2(5, 5)
+
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="." unique_id=1839271657]
+position = Vector2(-14.5, 10.5)
+shape = SubResource("RectangleShape2D_kyqiw")

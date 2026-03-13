@@ -1,0 +1,367 @@
+[gd_scene format=3 uid="uid://ey1bhjs7q3ac"]
+
+[ext_resource type="Texture2D" uid="uid://c5wsl4eyf3w0c" path="res://PNG/Road_01/Road_01_Tile_01/Road_01_Tile_01.png" id="1_jamms"]
+[ext_resource type="Texture2D" uid="uid://d0kqmwn8q3832" path="res://PNG/Road_01/Road_01_Tile_01/Layers/Road_Main.png" id="1_u56os"]
+[ext_resource type="Texture2D" uid="uid://dd6ox2pdpbs8j" path="res://PNG/Road_01/Road_01_Tile_02/Road_01_Tile_02.png" id="2_uyivd"]
+[ext_resource type="Texture2D" uid="uid://ya1pc3x2eg6y" path="res://PNG/Road_01/Road_01_Tile_04/Road_01_Tile_04.png" id="3_k3jxm"]
+[ext_resource type="Texture2D" uid="uid://bchpsovymmgg4" path="res://PNG/Road_01/Road_01_Tile_03/Layers/Road_Main.png" id="3_p5bpg"]
+[ext_resource type="Texture2D" uid="uid://cd0ik8y7lobnv" path="res://PNG/Road_01/Road_01_Tile_04/Layers/Road_Main.png" id="4_sxr1a"]
+[ext_resource type="Texture2D" uid="uid://diiv0dedpgh7y" path="res://PNG/Road_01/Road_01_Tile_06/Layers/Road_Main.png" id="5_rnkvu"]
+[ext_resource type="Texture2D" uid="uid://bx2qwpuhw7ipu" path="res://PNG/Road_01/Road_01_Tile_04/Layers/Road_Side_02.png" id="5_y8yw4"]
+[ext_resource type="Texture2D" uid="uid://dssp5y0le6wbb" path="res://PNG/Road_01/Road_01_Tile_04/Layers/Road_Side_01.png" id="6_k4ugk"]
+[ext_resource type="Texture2D" uid="uid://dqk5mxpiolm2k" path="res://PNG/Road_01/Road_01_Tile_06/Road_01_Tile_06.png" id="7_jdwpc"]
+[ext_resource type="Texture2D" uid="uid://crf8fyitwc7cf" path="res://PNG/Road_01/Road_01_Tile_06/Layers/Road_Side_02.png" id="9_pak4b"]
+[ext_resource type="Texture2D" uid="uid://0tg1qmwe8b25" path="res://PNG/Road_01/Road_01_Tile_03/Road_01_Tile_03.png" id="10_ib5ke"]
+[ext_resource type="Texture2D" uid="uid://cyiqk6qivuj4p" path="res://PNG/Road_01/Road_01_Tile_01/Layers/Road_Side_01.png" id="12_0g4cw"]
+[ext_resource type="Texture2D" uid="uid://djtm83q2x5c2t" path="res://PNG/Road_01/Road_01_Tile_03/Layers/Road_Side_01.png" id="15_6g0hi"]
+[ext_resource type="Texture2D" uid="uid://djux2eagfr8te" path="res://PNG/Road_01/Road_01_Tile_07/Road_01_Tile_07.png" id="15_jamms"]
+
+[node name="Road" type="Node2D" unique_id=706373478]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=123022626]
+visibility_layer = 4
+position = Vector2(-329, 1496)
+scale = Vector2(0.1, 0.1)
+
+[node name="Road01Tile01" type="Sprite2D" parent="Sprite2D" unique_id=1735278999]
+position = Vector2(-329, 1496)
+texture = ExtResource("1_jamms")
+
+[node name="Road01Tile02" type="Sprite2D" parent="Sprite2D" unique_id=429527353]
+position = Vector2(-328, 900)
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile04" type="Sprite2D" parent="Sprite2D" unique_id=1993932589]
+position = Vector2(227, 898)
+texture = ExtResource("3_k3jxm")
+
+[node name="RoadMain" type="Sprite2D" parent="Sprite2D" unique_id=1391559301]
+position = Vector2(226, 1496)
+texture = ExtResource("4_sxr1a")
+
+[node name="RoadSide02" type="Sprite2D" parent="Sprite2D" unique_id=1521894668]
+position = Vector2(227, 1795)
+texture = ExtResource("5_y8yw4")
+
+[node name="Road01Tile05" type="Sprite2D" parent="Sprite2D" unique_id=1321817518]
+position = Vector2(739, 1496)
+texture = ExtResource("3_k3jxm")
+
+[node name="RoadMain2" type="Sprite2D" parent="Sprite2D" unique_id=14773615]
+position = Vector2(740, 898)
+texture = ExtResource("4_sxr1a")
+
+[node name="RoadSide01" type="Sprite2D" parent="Sprite2D" unique_id=1474575550]
+position = Vector2(739, 601)
+texture = ExtResource("6_k4ugk")
+
+[node name="Road01Tile06" type="Sprite2D" parent="Sprite2D" unique_id=1708906086]
+position = Vector2(1252, 899)
+texture = ExtResource("3_k3jxm")
+
+[node name="RoadMain3" type="Sprite2D" parent="Sprite2D" unique_id=1254492114]
+position = Vector2(1251, 1495)
+texture = ExtResource("4_sxr1a")
+
+[node name="RoadSide03" type="Sprite2D" parent="Sprite2D" unique_id=1136800061]
+position = Vector2(1251, 1794)
+texture = ExtResource("5_y8yw4")
+
+[node name="Road01Tile07" type="Sprite2D" parent="Sprite2D" unique_id=226775372]
+position = Vector2(1892, 1027)
+texture = ExtResource("7_jdwpc")
+
+[node name="RoadMain4" type="Sprite2D" parent="Sprite2D" unique_id=1683778796]
+position = Vector2(1966.5, 1623)
+scale = Vector2(1.1966146, 1)
+texture = ExtResource("5_rnkvu")
+
+[node name="RoadSide04" type="Sprite2D" parent="Sprite2D" unique_id=1860233389]
+position = Vector2(1945, 1922)
+scale = Vector2(1.140625, 1)
+texture = ExtResource("9_pak4b")
+
+[node name="Road01Tile03" type="Sprite2D" parent="Sprite2D" unique_id=116855316]
+position = Vector2(2533, 1155)
+texture = ExtResource("10_ib5ke")
+
+[node name="RoadMain5" type="Sprite2D" parent="Sprite2D" unique_id=1514662252]
+position = Vector2(3064.9998, 1129)
+rotation = -1.5814168
+texture = ExtResource("1_u56os")
+
+[node name="RoadSide05" type="Sprite2D" parent="Sprite2D" unique_id=666137129]
+position = Vector2(3109.9995, 1176)
+rotation = -1.5737594
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("12_0g4cw")
+
+[node name="Road01Tile08" type="Sprite2D" parent="Sprite2D" unique_id=1823897613]
+position = Vector2(3082, 599)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile09" type="Sprite2D" parent="Sprite2D" unique_id=1395182129]
+position = Vector2(3083, -426)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile10" type="Sprite2D" parent="Sprite2D" unique_id=1143257963]
+position = Vector2(3084, -981)
+texture = ExtResource("2_uyivd")
+
+[node name="RoadMain6" type="Sprite2D" parent="Sprite2D" unique_id=1378295781]
+position = Vector2(3660, -1003)
+rotation = -1.5707964
+texture = ExtResource("1_u56os")
+
+[node name="RoadSide06" type="Sprite2D" parent="Sprite2D" unique_id=2094606868]
+position = Vector2(3702, -958)
+rotation = -1.5707964
+texture = ExtResource("12_0g4cw")
+
+[node name="RoadMain7" type="Sprite2D" parent="Sprite2D" unique_id=2113753777]
+position = Vector2(3681, -1534)
+rotation = 1.5707964
+texture = ExtResource("3_p5bpg")
+
+[node name="RoadMain8" type="Sprite2D" parent="Sprite2D" unique_id=2076140708]
+position = Vector2(3164, -2046)
+rotation = -3.1415925
+texture = ExtResource("3_p5bpg")
+
+[node name="Road01Tile11" type="Sprite2D" parent="Sprite2D" unique_id=1338080444]
+position = Vector2(2706, 1731)
+rotation = 1.5707964
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile34" type="Sprite2D" parent="Sprite2D" unique_id=303365430]
+position = Vector2(-893, -1676)
+rotation = -1.5707963
+texture = ExtResource("3_k3jxm")
+
+[node name="Road01Tile12" type="Sprite2D" parent="Sprite2D" unique_id=1472532470]
+position = Vector2(-421, -526)
+rotation = 1.5707964
+texture = ExtResource("7_jdwpc")
+
+[node name="Road01Tile13" type="Sprite2D" parent="Sprite2D" unique_id=1017567556]
+position = Vector2(-550, 157)
+rotation = -3.1415925
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile14" type="Sprite2D" parent="Sprite2D" unique_id=166716641]
+position = Vector2(-1148, 154)
+texture = ExtResource("1_jamms")
+
+[node name="Road01Tile15" type="Sprite2D" parent="Sprite2D" unique_id=1066913454]
+position = Vector2(-1020, -526)
+rotation = 1.5707964
+texture = ExtResource("7_jdwpc")
+
+[node name="Road01Tile16" type="Sprite2D" parent="Sprite2D" unique_id=1892288406]
+position = Vector2(-892, -1164)
+rotation = 1.5707964
+texture = ExtResource("3_k3jxm")
+
+[node name="Road01Tile17" type="Sprite2D" parent="Sprite2D" unique_id=2004431890]
+position = Vector2(-894, -2074)
+rotation = 1.5707964
+texture = ExtResource("3_k3jxm")
+
+[node name="Road01Tile18" type="Sprite2D" parent="Sprite2D" unique_id=1491806966]
+position = Vector2(-892, -2627)
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile19" type="Sprite2D" parent="Sprite2D" unique_id=1353865316]
+position = Vector2(-337, -2628)
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile20" type="Sprite2D" parent="Sprite2D" unique_id=350988159]
+position = Vector2(174, -2628)
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile21" type="Sprite2D" parent="Sprite2D" unique_id=762146486]
+position = Vector2(686, -2628)
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile22" type="Sprite2D" parent="Sprite2D" unique_id=486171846]
+position = Vector2(1200, -2627)
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile23" type="Sprite2D" parent="Sprite2D" unique_id=380305399]
+position = Vector2(1713, -2628)
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile24" type="Sprite2D" parent="Sprite2D" unique_id=401534093]
+position = Vector2(2268, -2629)
+rotation = -1.5707964
+texture = ExtResource("1_jamms")
+
+[node name="Road01Tile25" type="Sprite2D" parent="Sprite2D" unique_id=1353570197]
+position = Vector2(2271, -3184)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile26" type="Sprite2D" parent="Sprite2D" unique_id=804090398]
+position = Vector2(3680, -2046)
+rotation = 1.5707964
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile27" type="Sprite2D" parent="Sprite2D" unique_id=1708296012]
+position = Vector2(2274, -3732)
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile28" type="Sprite2D" parent="Sprite2D" unique_id=472873864]
+position = Vector2(2831, -3733)
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile29" type="Sprite2D" parent="Sprite2D" unique_id=2086627253]
+position = Vector2(3344, -3736)
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile30" type="Sprite2D" parent="Sprite2D" unique_id=2139942453]
+position = Vector2(3984, -3608)
+texture = ExtResource("7_jdwpc")
+
+[node name="Road01Tile31" type="Sprite2D" parent="Sprite2D" unique_id=1732332490]
+position = Vector2(4665, -3478)
+rotation = -3.1415925
+texture = ExtResource("1_jamms")
+
+[node name="Road01Tile32" type="Sprite2D" parent="Sprite2D" unique_id=594260074]
+position = Vector2(4667, -2924)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile33" type="Sprite2D" parent="Sprite2D" unique_id=209874697]
+position = Vector2(4668, -2413)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile35" type="Sprite2D" parent="Sprite2D" unique_id=910550]
+position = Vector2(4667, -1904)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile36" type="Sprite2D" parent="Sprite2D" unique_id=280816900]
+position = Vector2(4669, -1392)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile37" type="Sprite2D" parent="Sprite2D" unique_id=2009759684]
+position = Vector2(4668, -880)
+rotation = 1.5707964
+texture = ExtResource("3_k3jxm")
+
+[node name="Road01Tile38" type="Sprite2D" parent="Sprite2D" unique_id=747666376]
+position = Vector2(4669, -369)
+rotation = 1.5707964
+texture = ExtResource("3_k3jxm")
+
+[node name="Road01Tile39" type="Sprite2D" parent="Sprite2D" unique_id=1907811962]
+position = Vector2(4540, 270)
+rotation = 1.5707964
+texture = ExtResource("7_jdwpc")
+
+[node name="Road01Tile40" type="Sprite2D" parent="Sprite2D" unique_id=876367020]
+position = Vector2(4285, 1035)
+rotation = 1.5707964
+texture = ExtResource("7_jdwpc")
+
+[node name="Road01Tile41" type="Sprite2D" parent="Sprite2D" unique_id=1065782932]
+position = Vector2(4157, 1719)
+rotation = -3.1415925
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile42" type="Sprite2D" parent="Sprite2D" unique_id=1837120350]
+position = Vector2(3730, 1720)
+texture = ExtResource("15_jamms")
+
+[node name="Road01Tile43" type="Sprite2D" parent="Sprite2D" unique_id=675630635]
+position = Vector2(3305, 1721)
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile44" type="Sprite2D" parent="Sprite2D" unique_id=495330471]
+position = Vector2(3304, 2315)
+rotation = -3.1415925
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile45" type="Sprite2D" parent="Sprite2D" unique_id=309016851]
+position = Vector2(2710, 2314)
+rotation = -1.5707964
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile46" type="Sprite2D" parent="Sprite2D" unique_id=568305754]
+position = Vector2(3082, 86)
+rotation = 1.5707964
+texture = ExtResource("10_ib5ke")
+
+[node name="RoadSide07" type="Sprite2D" parent="Sprite2D" unique_id=1683482652]
+position = Vector2(2638, -2353)
+rotation = 0.003423023
+texture = ExtResource("15_6g0hi")
+
+[node name="Road01Tile47" type="Sprite2D" parent="Sprite2D" unique_id=1760075113]
+position = Vector2(2098, -2045)
+rotation = 0.003423023
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile48" type="Sprite2D" parent="Sprite2D" unique_id=194104800]
+position = Vector2(2094, -1450)
+rotation = -3.1381695
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile49" type="Sprite2D" parent="Sprite2D" unique_id=1164694406]
+position = Vector2(1541.0001, -1452)
+rotation = 0.003423023
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile50" type="Sprite2D" parent="Sprite2D" unique_id=266669091]
+position = Vector2(1028.0002, -1454)
+rotation = 0.003423023
+texture = ExtResource("10_ib5ke")
+
+[node name="Road01Tile51" type="Sprite2D" parent="Sprite2D" unique_id=567290700]
+position = Vector2(388, -1584)
+rotation = 0.003423023
+texture = ExtResource("7_jdwpc")
+
+[node name="Road01Tile52" type="Sprite2D" parent="Sprite2D" unique_id=913734047]
+position = Vector2(-291.99976, -1714)
+rotation = 0.003423023
+texture = ExtResource("2_uyivd")
+
+[node name="Road01Tile53" type="Sprite2D" parent="Sprite2D" unique_id=1412187349]
+position = Vector2(-294, -1162)
+rotation = 1.5742193
+texture = ExtResource("10_ib5ke")
+
+[node name="RoadMain9" type="Sprite2D" parent="Sprite2D" unique_id=815266662]
+position = Vector2(2652, -2045)
+texture = ExtResource("3_p5bpg")
+
+[node name="RoadSide08" type="Sprite2D" parent="Sprite2D" unique_id=242638972]
+position = Vector2(3976, -1534)
+rotation = 1.5707964
+texture = ExtResource("15_6g0hi")
+
+[node name="RoadSide09" type="Sprite2D" parent="Sprite2D" unique_id=19193540]
+position = Vector2(3379, -1505)
+rotation = -1.5707961
+texture = ExtResource("15_6g0hi")
+
+[node name="RoadSide10" type="Sprite2D" parent="Sprite2D" unique_id=732021790]
+position = Vector2(2655, -1742)
+rotation = -3.1381698
+texture = ExtResource("15_6g0hi")
+
+[node name="RoadSide11" type="Sprite2D" parent="Sprite2D" unique_id=666749271]
+position = Vector2(3150, -2351)
+rotation = 0.003423023
+texture = ExtResource("15_6g0hi")
+
+[node name="RoadSide12" type="Sprite2D" parent="Sprite2D" unique_id=1834008216]
+position = Vector2(3167, -1740)
+rotation = -3.1381698
+texture = ExtResource("15_6g0hi")

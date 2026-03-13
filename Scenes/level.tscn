@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://c15mnfymrn2do"]
+
+[ext_resource type="Script" uid="uid://cx7dkjqlvkuc" path="res://Scenes/level.gd" id="1_oi3di"]
+[ext_resource type="PackedScene" uid="uid://ey1bhjs7q3ac" path="res://Scenes/road.tscn" id="1_vonw3"]
+[ext_resource type="PackedScene" uid="uid://7mg7lgos85hb" path="res://Scenes/Player.tscn" id="2_oi3di"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vonw3"]
+size = Vector2(7065.002, 350.00012)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oi3di"]
+size = Vector2(819.99854, 4740.005)
+
+[node name="Level" type="Node2D" unique_id=1528536909]
+script = ExtResource("1_oi3di")
+metadata/_edit_lock_ = true
+
+[node name="Road" parent="." unique_id=706373478 instance=ExtResource("1_vonw3")]
+position = Vector2(518, -817.99994)
+scale = Vector2(0.8, 0.8)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1718937560]
+position = Vector2(217, 593)
+scale = Vector2(0.2, 0.2)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=676642456]
+position = Vector2(1904.9999, -3084.9995)
+scale = Vector2(0.9999986, 0.9999986)
+shape = SubResource("RectangleShape2D_vonw3")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=275011000]
+position = Vector2(-1539.9985, -1019.99963)
+scale = Vector2(0.9999986, 0.9999986)
+shape = SubResource("RectangleShape2D_oi3di")
+
+[node name="Player" parent="." unique_id=305059421 instance=ExtResource("2_oi3di")]
+position = Vector2(603, 586.00006)
+rotation = 1.604522
+collision_mask = 2
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1464846383]
+collision_layer = 2
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=1042679004]
+polygon = PackedVector2Array(544, 541, 541, 556, 535, 567, 529, 573, 518, 582, 497, 588, 484, 588, 468, 579, 460, 571, 452, 558, 448, 545, 433, 543, 420, 540, 402, 529, 389, 523, 370, 523, 355, 523, 335, 523, 316, 523, 308, 523, 275, 523, 244, 522, 225, 513, 209, 496, 204, 483, 205, 463, 219, 438, 242, 428, 266, 425, 307, 426, 345, 426, 383, 426, 407, 436, 422, 447, 447, 448, 473, 447, 478, 443, 478, 391, 478, 344, 478, 311, 487, 296, 496, 285, 515, 277, 525, 275, 525, 257, 525, 238, 506, 240, 468, 240, 447, 242, 442, 253, 433, 275, 412, 286, 365, 287, 325, 287, 304, 286, 283, 275, 273, 267, 262, 266, 255, 266, 256, 285, 254, 323, 246, 337, 235, 353, 233, 373, 232, 381, 226, 397, 214, 408, 198, 414, 172, 413, 155, 403, 143, 386, 140, 374, 139, 350, 156, 324, 159, 296, 158, 282, 158, 213, 161, 179, 170, 162, 182, 152, 208, 144, 227, 144, 268, 145, 310, 144, 350, 145, 391, 144, 409, 145, 339, 57, 95, 89, 78, 580, 401, 601, 599, 633)
+metadata/_edit_lock_ = true
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=164928025]
+scale = Vector2(0.1, 0.1)
+collision_layer = 2
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D3" unique_id=1267039368]
+polygon = PackedVector2Array(5439.9995, 5399.9995, 5789.9995, 5389.9995, 5979.9995, 5249.9995, 6089.9995, 5049.9995, 6129.9995, 4769.9995, 6219.9995, 4629.9995, 6299.9995, 4479.9995, 6309.9995, 4279.9995, 6319.9995, 4179.9995, 6429.9995, 3989.9995, 6499.9995, 3869.9995, 6509.9995, 3749.9998, 6509.9995, 3389.9998, 6509.9995, 3269.9998, 6519.9995, 2759.9998, 6509.9995, 2119.9998, 6509.9995, 1359.9999, 6489.9995, 1119.9999, 6399.9995, 939.99994, 6199.9995, 789.99994, 5969.9995, 759.99994, 5809.9995, 719.99994, 5719.9995, 649.99994, 5589.9995, 569.99994, 5219.9995, 559.99994, 4589.9995, 559.99994, 4449.9995, 589.99994, 4339.9995, 649.99994, 4129.9995, 939.99994, 4129.9995, 1359.9999, 4109.9995, 1429.9999, 4099.9995, 1459.9999, 4049.9995, 1369.9999, 3719.9998, 529.99994, 4969.9995, 269.99997, 7829.999, 449.99997, 7439.9995, 5929.9995, 6099.9995, 6229.9995)
+metadata/_edit_lock_ = true
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=389588963]
+collision_layer = 2
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D4" unique_id=1645242645]
+polygon = PackedVector2Array(492, 539, 486, 513, 465, 498, 438, 496, 422, 494, 416, 490, 390, 476, 381, 477, 292, 477, 252, 477, 252, 473, 368, 473, 389, 473, 405, 482, 422, 492, 460, 495, 464, 494, 498, 492, 519, 470, 523, 435, 523, 395, 525, 373, 524, 346, 526, 326, 543, 319, 566, 302, 573, 267, 570, 227, 565, 212, 554, 201, 529, 190, 496, 189, 455, 191, 426, 196, 403, 216, 400, 234, 396, 239, 376, 239, 335, 238, 314, 238, 300, 237, 270, 219, 242, 218, 213, 243, 208, 260, 207, 323, 186, 353, 186, 365, 205, 319, 206, 243, 206, 195, 223, 192, 250, 192, 277, 193, 337, 194, 397, 192, 427, 189, 438, 184, 455, 164, 460, 139, 459, 109, 461, 103, 487, 105, 551, 103, 563, 106, 571, 114, 580, 118, 588, 122, 600, 124, 603, 126, 604, 145, 604, 264, 605, 349, 603, 383, 592, 402, 586, 413, 583, 422, 584, 444, 575, 457, 566, 472, 564, 486, 561, 492, 539, 495, 527, 495, 512, 504, 503, 514, 498, 540, 498, 541, 498, 542, 497, 543, 496, 543, 495, 543, 493, 542)
+metadata/_edit_lock_ = true
