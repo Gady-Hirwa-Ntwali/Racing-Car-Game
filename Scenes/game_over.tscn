@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://dahold1b5oeis"]
+
+[ext_resource type="Script" uid="uid://d3okhxty1s47m" path="res://Scenes/game_over.gd" id="1_ek8ke"]
+[ext_resource type="FontFile" uid="uid://yhi2toxv3jhb" path="res://fonts/Kaijuz.otf" id="2_8fo1c"]
+[ext_resource type="Texture2D" uid="uid://cac62l6xl2w0e" path="res://Game over/Screenshot 2026-03-16 101018.png" id="2_ek8ke"]
+[ext_resource type="AudioStream" uid="uid://dy0p3tw7sesou" path="res://audio/GameFinishSound.mp3" id="4_eoghk"]
+
+[node name="Game over" type="Control" unique_id=695318007]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 57.0
+offset_right = 10.0
+offset_bottom = 57.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ek8ke")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1300044007]
+layout_mode = 0
+offset_left = 6.9999995
+offset_right = 9696.999
+offset_bottom = 5332.0
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_ek8ke")
+metadata/_edit_lock_ = true
+
+[node name="Label3" type="Label" parent="." unique_id=1088247649]
+layout_mode = 0
+offset_left = 85.0
+offset_top = -71.0
+offset_right = 996.0
+offset_bottom = 484.0
+theme_override_colors/font_color = Color(1.3137892, 0.10130917, 0.096326366, 1)
+theme_override_fonts/font = ExtResource("2_8fo1c")
+theme_override_font_sizes/font_size = 500
+text = "DNF"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=985507761]
+layout_mode = 0
+offset_left = 422.0
+offset_top = 362.0
+offset_right = 1044.0
+offset_bottom = 566.0
+theme_override_colors/font_color = Color(1.3137892, 0.10130917, 0.096326366, 1)
+theme_override_fonts/font = ExtResource("2_8fo1c")
+theme_override_font_sizes/font_size = 70
+text = "Score: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1884131403]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 429.0
+offset_right = 1021.0
+offset_bottom = 633.0
+theme_override_colors/font_color = Color(1.3137892, 0.10130917, 0.096326366, 1)
+theme_override_fonts/font = ExtResource("2_8fo1c")
+theme_override_font_sizes/font_size = 70
+text = "Press Space bar to Start Again"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1318401749]
+stream = ExtResource("4_eoghk")
+autoplay = true

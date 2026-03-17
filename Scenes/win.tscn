@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cji4jfhaluy3p"]
+
+[ext_resource type="Script" uid="uid://q2ume7n78sar" path="res://Scenes/win.gd" id="1_611cj"]
+[ext_resource type="Texture2D" uid="uid://da0ieulk64m7e" path="res://Game over/vertical-shot-mysterious-breathtaking-sunset-ocean.jpg" id="1_j84t1"]
+[ext_resource type="FontFile" uid="uid://citgb0ordw57m" path="res://fonts/Kaijuz.ttf" id="3_g1l0l"]
+[ext_resource type="FontFile" uid="uid://yhi2toxv3jhb" path="res://fonts/Kaijuz.otf" id="4_g1l0l"]
+[ext_resource type="AudioStream" uid="uid://dy0p3tw7sesou" path="res://audio/GameFinishSound.mp3" id="5_3xxyo"]
+
+[node name="Win" type="Control" unique_id=1216309193]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_611cj")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1483136874]
+layout_mode = 0
+offset_left = -5.0
+offset_top = -3.0
+offset_right = 10524.999
+offset_bottom = 5997.0
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_j84t1")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=231144758]
+layout_mode = 0
+offset_left = 2460.0
+offset_top = 904.9999
+offset_right = 8119.999
+offset_bottom = 2819.9995
+theme_override_fonts/font = ExtResource("3_g1l0l")
+theme_override_font_sizes/font_size = 1000
+text = "Victory"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="TextureRect" unique_id=1281460670]
+layout_mode = 0
+offset_left = 2280.0
+offset_top = 2514.9998
+offset_right = 7939.999
+offset_bottom = 4429.9995
+theme_override_fonts/font = ExtResource("4_g1l0l")
+theme_override_font_sizes/font_size = 500
+text = "score: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="TextureRect" unique_id=821906696]
+layout_mode = 0
+offset_left = 2465.0
+offset_top = 3635.0
+offset_right = 8370.0
+offset_bottom = 5550.0
+theme_override_fonts/font = ExtResource("4_g1l0l")
+theme_override_font_sizes/font_size = 500
+text = "press space to start Again"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=881320121]
+stream = ExtResource("5_3xxyo")
+autoplay = true

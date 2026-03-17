@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://detx1mtnyvtoo"]
+
+[ext_resource type="FontFile" uid="uid://4qegklxmkp52" path="res://fonts/subatomic.tsoonami.ttf" id="1_fyqef"]
+[ext_resource type="Script" uid="uid://bucwgli7qi6pp" path="res://Scenes/ui.gd" id="1_m6e0p"]
+[ext_resource type="Texture2D" uid="uid://ekoibadqcvds" path="res://Life/battery.png" id="3_nf4gj"]
+[ext_resource type="Texture2D" uid="uid://c86mdgyqxuj8y" path="res://Life/rectangle.png" id="4_2246s"]
+
+[node name="UI" type="Control" unique_id=786033654 groups=["ui"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m6e0p")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=734371018 groups=["ui"]]
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=563622735]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -262.0
+offset_top = 15.0
+offset_right = -50.0
+offset_bottom = 55.0
+grow_horizontal = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=3482990]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=1432548976]
+layout_mode = 2
+texture = ExtResource("4_2246s")
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=135449181]
+layout_mode = 2
+texture = ExtResource("4_2246s")
+
+[node name="TextureRect4" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=904351570]
+layout_mode = 2
+texture = ExtResource("4_2246s")
+
+[node name="TextureRect5" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=306886511]
+layout_mode = 2
+texture = ExtResource("4_2246s")
+
+[node name="TextureRect6" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=724638678]
+layout_mode = 2
+texture = ExtResource("4_2246s")
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=1196544060]
+layout_mode = 2
+texture = ExtResource("4_2246s")
+
+[node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer" unique_id=1602863779]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -304.0
+offset_top = -10.0
+offset_bottom = 84.0
+grow_horizontal = 0
+
+[node name="Life" type="TextureRect" parent="CanvasLayer/MarginContainer2" unique_id=685015295]
+layout_mode = 2
+texture = ExtResource("3_nf4gj")
+
+[node name="MarginContainer3" type="MarginContainer" parent="CanvasLayer" unique_id=2030525674]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -90.5
+offset_right = 90.5
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="Score" type="Label" parent="CanvasLayer/MarginContainer3" unique_id=75674695]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_fyqef")
+theme_override_font_sizes/font_size = 35
+text = "Score: 0"
+
+[node name="MarginContainer4" type="MarginContainer" parent="CanvasLayer" unique_id=1478442032]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Time" type="Label" parent="CanvasLayer/MarginContainer4" unique_id=1897009936]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "00:00:00"
+
+[node name="Timer" type="Timer" parent="." unique_id=329824521]

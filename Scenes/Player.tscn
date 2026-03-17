@@ -2,11 +2,16 @@
 
 [ext_resource type="Texture2D" uid="uid://ctvtylqxkksmn" path="res://car/formulaOneCar.png" id="1_4ccio"]
 [ext_resource type="Script" uid="uid://doh7dih0hn14n" path="res://Scenes/Player.gd" id="1_qj4oa"]
+[ext_resource type="Script" uid="uid://ij47rutk41dh" path="res://Scenes/static_detecter.gd" id="3_gntrk"]
+[ext_resource type="AudioStream" uid="uid://dlovwotud2fmd" path="res://audio/engine.wav" id="4_dewec"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kyqiw"]
 size = Vector2(151, 303)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dewec"]
+
 [node name="Player" type="RigidBody2D" unique_id=305059421]
+collision_mask = 7
 gravity_scale = 0.0
 script = ExtResource("1_qj4oa")
 
@@ -16,8 +21,27 @@ scale = Vector2(0.1, 0.1)
 texture = ExtResource("1_4ccio")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1582520845]
-zoom = Vector2(5, 5)
+zoom = Vector2(7, 7)
 
 [node name="CollisionPolygon2D" type="CollisionShape2D" parent="." unique_id=1839271657]
+visible = false
 position = Vector2(-14.5, 10.5)
 shape = SubResource("RectangleShape2D_kyqiw")
+
+[node name="Timer" type="Timer" parent="." unique_id=2101719214]
+autostart = true
+
+[node name="StaticDetecter" type="Area2D" parent="." unique_id=1502900610]
+collision_mask = 2
+script = ExtResource("3_gntrk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticDetecter" unique_id=1955114619]
+shape = SubResource("RectangleShape2D_dewec")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1005602528]
+stream = ExtResource("4_dewec")
+volume_db = -24.207
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="StaticDetecter" to="StaticDetecter" method="_on_body_entered"]

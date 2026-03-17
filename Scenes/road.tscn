@@ -16,6 +16,8 @@
 [ext_resource type="Texture2D" uid="uid://djtm83q2x5c2t" path="res://PNG/Road_01/Road_01_Tile_03/Layers/Road_Side_01.png" id="15_6g0hi"]
 [ext_resource type="Texture2D" uid="uid://djux2eagfr8te" path="res://PNG/Road_01/Road_01_Tile_07/Road_01_Tile_07.png" id="15_jamms"]
 
+[sub_resource type="Curve2D" id="Curve2D_busam"]
+
 [node name="Road" type="Node2D" unique_id=706373478]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=123022626]
@@ -365,3 +367,8 @@ texture = ExtResource("15_6g0hi")
 position = Vector2(3167, -1740)
 rotation = -3.1381698
 texture = ExtResource("15_6g0hi")
+
+[node name="Path2D" type="Path2D" parent="." unique_id=117195109]
+curve = SubResource("Curve2D_busam")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=782974910]

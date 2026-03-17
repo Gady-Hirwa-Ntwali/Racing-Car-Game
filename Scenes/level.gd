@@ -1,4 +1,6 @@
 extends Node2D
 
 func _ready() -> void:
-	pass
+	$AudioStreamPlayer2D.stream.loop = true
+
+	
